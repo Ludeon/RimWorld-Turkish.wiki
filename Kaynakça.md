@@ -8,3 +8,4 @@ Wiki projesi hala görünmekte olduğu gibi yapım aşamasındadır, lütfen hat
 
 
 
+* Yapım aşamasında işareti pixabay aittir.
