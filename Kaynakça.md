@@ -8,4 +8,3 @@ Wiki projesi hala görünmekte olduğu gibi yapım aşamasındadır, lütfen hat
 
 
 
-**Kullanılan Resim Telifleri Pixabay'a Aittir.**
