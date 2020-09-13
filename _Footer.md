@@ -1,1 +1,0 @@
-[Ana Sayfa](https://github.com/Ludeon/RimWorld-Turkish/wiki/Ana-Sayfa)
