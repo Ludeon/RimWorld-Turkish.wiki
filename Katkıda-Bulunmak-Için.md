@@ -11,7 +11,7 @@ Katkıda bulunmak için yapmanız gerekenler sırasıyla,
 7. Open in Visual Studio Code/Notepad++  seçeneğini seçin dosyalara göz atın ve çevirin, çeviri bittikten sonra kaydedin GitHub Desktopa gelin ve açıklama girip commit to master tuşuna basın. Artık siz de Resmi bir çevirmensiniz!
 
 * Şimdi kaldı çalışıp çalışmadığını test etmek, korkmayın gerçekten bir dakika dahi almıyor!
-1. Open in VSC/N++ ekranına geri gelin,
+1. GitHub Desktop'a geri gelin,
 2. Show in explorer tuşuna tıklayın
 3. Dosyaları kopyalayıp (kesmeden) oyununuzun inik olduğu dosyaya gidin, steam'den oynuyorsanız muhtemelen C:\Program Files (x86)\Steam\steamapps\common\RimWorld dosyasında olacaktır (hızlı gitmek için dosya gezgininin üst çubuğuna kopyala-yapıştır yapıp enter basın),
 4. Oradan dosyanın yedeğini almanız iyi olacaktır, Data > Core > Languages dosyasına gelin,
