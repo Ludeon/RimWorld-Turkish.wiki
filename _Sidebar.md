@@ -5,4 +5,3 @@
 
 
 
-![](https://cdn.pixabay.com/photo/2013/07/12/15/39/construction-area-150275_960_720.png)
