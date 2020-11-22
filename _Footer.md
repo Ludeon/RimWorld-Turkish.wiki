@@ -1,1 +1,1 @@
-Wiki sayfası yapım aşamasında, lütfen yanlışları pek takmayın.
+Wiki sayfası şu anda üzerinde çalışılmıyor.
