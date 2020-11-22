@@ -1,0 +1,1 @@
+Çeviri ekibimizin zor uğraşları üzerine oluşturulan Türkçe çevirimiz, aramızdan Github wiki dizaynlamasında doğru düzgün işini bilen biri olmadığından dolayı malesef wiki sayfamızı devam ettiremiyoruz. Gönüllü olarak çeviri sayfamıza (tam erişim) dahil olmak için lütfen ludeonhelp@gmail.com adresine Github isminizi ve çevirimize dahil olmak istediğinizi mail atın.
