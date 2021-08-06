@@ -1,1 +1,1 @@
-Wiki sayfası şu anda üzerinde çalışılmıyor.
+Wiki is currently under construction. Major edits are to be expected. @LadySmith
